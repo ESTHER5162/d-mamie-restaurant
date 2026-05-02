@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dmamie  Restaurant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navbar -->
+    <nav class="bg-black/50 absolute w-full text-white p-4 flex justify-between items-center z-50">
+        <div class="text-2xl font-bold text-indigo-400">Dmamie Restaurant</div>
+        <ul class="hidden md:flex space-x-6 text-sm">
+            <li><a href="#" class="hover:text-pink-400">Home</a></li>
+            <li><a href="#" class="hover:text-pink-400">About</a></li>
+            <li><a href="#" class="hover:text-pink-400">Menu</a></li>
+            <li><a href="#" class="hover:text-pink-400">Services</a></li>
+            <li><a href="#" class="hover:text-pink-400">Events</a></li>
+            <li><a href="#" class="hover:text-pink-400">Gallery</a></li>
+            <li><a href="#" class="hover:text-pink-400">Blog</a></li>
+            <li><a href="#" class="hover:text-pink-400">Contact</a></li>
+        </ul>
+        <button class="bg-pink-400 hover:bg-pink-500 px-4 py-2 rounded text-sm font-bold text-white">
+            BOOK A TABLE
+        </button>
+    </nav>
+
+    <!-- Hero -->
+    <header class="relative h-screen flex flex-col items-center justify-center text-center text-white bg-cover bg-center"
+        style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1000');">
+        
+        <h1 class="text-5xl font-bold mb-4">GOOD FOOD, GREAT LIVING</h1>
+        <p class="max-w-2xl mb-8 text-gray-200">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+        </p>
+
+        <div class="space-x-4">
+            <button class="bg-pink-400 hover:bg-pink-500 px-6 py-3 rounded font-bold text-white">
+                MAKE YOUR ORDER
+            </button>
+            <button class="border border-white px-6 py-3 rounded font-bold">
+                BOOK A TABLE NOW
+            </button>
+        </div>
+    </header>
+
+    <!-- About -->
+    <section class="py-20 px-10 flex flex-col md:flex-row items-center gap-12 max-w-7xl mx-auto">
+        <div class="md:w-1/2">
+            <h2 class="text-3xl font-bold mb-4">About Us</h2>
+            <p class="text-gray-600 mb-4">
+             Taste the Moment.
+            </p>
+            <p class="text-gray-600 mb-6">
+                Quas esse dolor aperiam maxime eaque sed architecto ea quam.
+            </p>
+            <button class="bg-pink-400 hover:bg-pink-500 px-6 py-2 rounded text-white font-bold">
+                READ MORE
+            </button>
+        </div>
+        <div class="md:w-1/2">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=800"
+                 class="rounded-xl shadow-lg">
+        </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="bg-indigo-50 py-20 px-10 text-center">
+        <h2 class="text-3xl font-bold mb-10">Our Delicious Menus</h2>
+
+        <div class="bg-white p-6 rounded-xl shadow-md max-w-5xl mx-auto mb-10 flex flex-col md:flex-row gap-8 items-center">
+            <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&q=80&w=400"
+                 class="rounded-lg w-full md:w-1/3">
+            <div class="text-left">
+                <h3 class="text-2xl font-bold">Breakfast Foods</h3>
+                <p class="text-gray-500 mb-4 italic">Bread / Egg / Chips / Salad</p>
+                <button class="bg-pink-400 hover:bg-pink-500 px-4 py-2 rounded text-white text-sm">
+                    ORDER NOW
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="bg-pink-400 py-20 px-10 text-center text-white">
+        <h2 class="text-3xl font-bold mb-4">Our Services</h2>
+        <p class="mb-10 max-w-2xl mx-auto opacity-90">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        </p>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4 max-w-5xl mx-auto">
+            <div class="bg-white text-pink-500 py-4 rounded font-bold shadow-md">Wedding Events</div>
+            <div class="bg-white text-pink-500 py-4 rounded font-bold shadow-md">Food Catering</div>
+            <div class="bg-white text-pink-500 py-4 rounded font-bold shadow-md">Birthday Parties</div>
+            <div class="bg-white text-pink-500 py-4 rounded font-bold shadow-md">Night Clubbing</div>
+            <div class="bg-white text-pink-500 py-4 rounded font-bold shadow-md">Beauty Babes</div>
+            <div class="bg-white text-pink-500 py-4 rounded font-bold shadow-md">Spa 4 Girls</div>
+        </div>
+    </section>
+
+    <!-- Events -->
+    <section class="bg-[#4a3b2a] py-20 px-10 text-center text-white">
+        <h2 class="text-3xl font-bold mb-10">Events</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+            <div class="bg-white text-black rounded-xl overflow-hidden shadow-xl p-6">
+                <h4 class="font-bold text-lg">Jolly Cakes Event</h4>
+                <p class="text-pink-400 font-bold text-xl">Le500.00</p>
+                <button class="bg-pink-400 hover:bg-pink-500 text-white px-4 py-2 rounded text-sm mt-4">
+                    Book a Ticket
+                </button>
+            </div>
+
+            <div class="bg-white text-black rounded-xl overflow-hidden shadow-xl p-6">
+                <h4 class="font-bold text-lg">Pancakes Event</h4>
+                <p class="text-pink-400 font-bold text-xl">Le600.00</p>
+                <button class="bg-pink-400 hover:bg-pink-500 text-white px-4 py-2 rounded text-sm mt-4">
+                    Book a Ticket
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="max-w-7xl mx-auto my-20 p-10">
+        <h2 class="text-3xl font-bold mb-4">Book A Table</h2>
+
+        <form class="space-y-4">
+            <input type="text" placeholder="Full Name" class="w-full border p-3 rounded">
+            <input type="email" placeholder="Email" class="w-full border p-3 rounded">
+            <textarea rows="5" class="w-full border p-3 rounded"></textarea>
+
+            <button class="bg-pink-400 hover:bg-pink-500 w-full py-4 text-white font-bold rounded">
+                Send Message
+            </button>
+        </form>
+    </section>
+
+    <footer class="bg-gray-100 py-6 text-center text-xs text-gray-500">
+        ©️ Classic 2026. Dmamie Restaurant
+    </footer>
+
+</body>
+</html>
